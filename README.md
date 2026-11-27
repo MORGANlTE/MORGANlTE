@@ -32,12 +32,6 @@
   Renders inline and display mathematics in NotebookLM using KaTeX.
 </p>
 
-<p align="center">
-  <img src="./assets/projects/smartwatch.svg" alt="Smartwatch" width="36" height="36"><br>
-  <a href="https://github.com/MORGANlTE/CleanYourSmartwatch"><strong>CleanMyWatch</strong></a><br>
-  Experimental Samsung Wear OS auditing and battery measurement tools.
-</p>
-
 <br/>
 
 <h2 align="center" id="tech-stack">Tech stack</h2>
