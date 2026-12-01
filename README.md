@@ -32,6 +32,14 @@
   Renders inline and display mathematics in NotebookLM using KaTeX.
 </p>
 
+<p align="center">
+  <img src="./assets/tech/java.svg" alt="Morphe Patches" width="36" height="36"><br>
+  <a href="https://github.com/MORGANlTE/M-Patches"><strong>M Patches for Morphe</strong></a><br>
+  Patches for popular apps, mostly removing ads and trackers.
+</p>
+
+
+
 <br/>
 
 <h2 align="center" id="tech-stack">Tech stack</h2>
